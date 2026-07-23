@@ -64,7 +64,7 @@ An ESP32-based IoT edge node that reads live sensor data (DHT22), displays it on
 
 ## Live Simulation Link
 
-[Open in Wokwi](https://wokwi.com/projects/470258531368572929)
+[Open in Wokwi] (https://wokwi.com/projects/470258531368572929). 
 
 ## File Structure
 
