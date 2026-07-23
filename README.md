@@ -1,7 +1,6 @@
-# esp32-smart-edge-node
-ESP32 firmware for a smart edge processing node — I2C LCD display, EEPROM data persistence, and WiFi/HTTP telemetry (Wokwi simulation).# ESP32 Smart Edge Processing Node
+# GetIntern Week 2 — ESP32 Smart Edge Processing Node
 
-An ESP32-based IoT edge node that reads live sensor data (DHT22), displays it on an I2C LCD, persists it to non-volatile EEPROM storage, and transmits it wirelessly via WiFi + HTTP POST in JSON format.
+An ESP32-based IoT edge node built for GetIntern's Embedded Systems track, Week 2 milestone. It reads live sensor data (DHT22), displays it on an I2C LCD, persists it to non-volatile EEPROM storage, and transmits it wirelessly via WiFi + HTTP POST in JSON format.
 
 ## Features
 
@@ -64,7 +63,7 @@ An ESP32-based IoT edge node that reads live sensor data (DHT22), displays it on
 
 ## Live Simulation Link
 
-[Open in Wokwi] (https://wokwi.com/projects/470258531368572929). 
+[Open in Wokwi](https://wokwi.com/projects/470258531368572929)
 
 ## File Structure
 
